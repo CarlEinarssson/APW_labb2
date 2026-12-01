@@ -30,3 +30,7 @@ Check that the top right corner of the notebook says **Trading workshop (.venv)*
 - **"requires the ipykernel package":** the wrong kernel is selected. Select **Trading workshop (.venv)**.
 - **"No Python 3.10 or newer found":** install Python from the link above and run `bash setup.sh` again.
 - **Start over from scratch:** delete the `.venv` folder and run `bash setup.sh` again.
+
+
+
+
