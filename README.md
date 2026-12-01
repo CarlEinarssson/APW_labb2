@@ -1,3 +1,12 @@
+
+
+Var fett kul att att få se hur strategierna vi gick igenom funkar, speciellt pairs trading var ganska clever. Jag är nog mest taggad på ML-strategier då jag tycker hela det området med ML är intressant, gradient descent, transformer osv.
+
+
+
+
+
+
 # Workshop: trading strategies
 
 ## What you need first
